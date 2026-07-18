@@ -5,28 +5,25 @@ Edit values here so both files stay in sync.
 import os
 import cv2
 
-# --- Focus detection: Groq API (free tier, no credit card, very fast) ---
-# 1. Sign up at https://console.groq.com  (email only, no card)
-# 2. Create an API key.
-# 3. Provide the key in ONE of these ways (never commit it to git):
-#      a) set an environment variable:  GROQ_API_KEY=your_key
-#      b) OR create a file named  secrets.py  next to this file containing:
-#             GROQ_API_KEY = "your_key_here"
-#    secrets.py is listed in .gitignore so it stays private.
-# Free tier = 30 requests/min — plenty, since we sample every 12s per student.
+# --- Focus detection: Groq API (free tier, no credit card) ---
+# The API key is read from the GROQ_API_KEY environment variable.
+# Each user creates their OWN free key at https://console.groq.com and sets it:
+#     Windows (PowerShell):  setx GROQ_API_KEY "your_key_here"   (reopen terminal)
+#     macOS / Linux:         export GROQ_API_KEY="your_key_here"
+# See the README "Getting Started" section for full step-by-step instructions.
+# (A local secrets.py file is also supported as a fallback — see README.)
 def _load_groq_key():
     key = os.environ.get("GROQ_API_KEY", "").strip()
     if key:
         return key
     try:
-        import secrets as _s          # local secrets.py (git-ignored)
+        import secrets as _s          # optional local secrets.py (git-ignored)
         return getattr(_s, "GROQ_API_KEY", "").strip()
     except Exception:
         return ""
 
 GROQ_API_KEY = _load_groq_key()
 GROQ_MODEL   = "qwen/qwen3.6-27b"   # current vision-capable model (image + text).
-                                    # Groq's llama-4-scout was deprecated Jun 2026.
                                     # If this ever 404s, check console.groq.com/docs/vision.
 
 # --- Camera ---
