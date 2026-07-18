@@ -1,0 +1,28 @@
+# --- SECRETS: never commit your API key ---
+secrets.py
+
+# --- generated at runtime ---
+enroll_photos/
+faces_model.yml
+faces_labels.json
+attendance.csv
+focus.csv
+
+# --- model weights (large; users download on first run) ---
+yolov8s.pt
+yolov8n.pt
+*.pt
+
+# --- python ---
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+env/
+
+# --- OS / editor junk ---
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
