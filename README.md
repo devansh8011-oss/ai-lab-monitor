@@ -1,6 +1,6 @@
 # AI Lab Monitoring System
 
-An AI system for school computer labs that automatically logs **who enters and
+An AI system for school **AI labs** that automatically logs **who enters and
 leaves**, **how long each student stays**, and gives an approximate read on
 whether each student is **focused or distracted** — all saved as simple CSV
 records the school can review.
