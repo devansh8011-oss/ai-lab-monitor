@@ -7,9 +7,7 @@ records the school can review.
 
 Built by **Devansh Grover**.
 
-> **Status: prototype.** This runs end-to-end and is meant for demonstration and
-> controlled testing, not unattended production use in a school yet. See
-> [Responsible use](#responsible-use) before deploying with real students.
+
 
 ---
 
