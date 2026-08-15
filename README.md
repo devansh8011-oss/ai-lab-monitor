@@ -29,7 +29,7 @@ If it's missing, install it from <https://www.python.org/downloads/>.
 ### Step 2 — Download this project
 
 ```bash
-git clone https://github.com/<your-username>/ai-lab-monitor.git
+git clone https://github.com/<devansh8011-oss>/ai-lab-monitor.git
 cd ai-lab-monitor
 ```
 
